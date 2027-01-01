@@ -4,6 +4,10 @@
 
 This project focuses on analysing medical insurance costs using Microsoft Power BI. The dashboard helps explore patterns and relationships between insurance charges and factors such as age, BMI, and smoking status.
 
+## Dashboard Preview
+
+![Medical Insurance Dashboard](Dashboard%20Preview.png)
+
 ## Objectives
 
 - Analyse medical insurance charges.
